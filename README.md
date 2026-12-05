@@ -50,36 +50,8 @@
 
 ## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30"> Tech Arsenal
 
-```bash
-┌──(immad㉿matrix)-[~/tech-stack]
-└─$ ls -la skills/ --sort=power
-```
-
-### 💻 Languages
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,cs,java,js,ts,php,dart,html,css&theme=dark" />
-</div>
-
-### 🧱 Frameworks & Platforms
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=django,fastapi,flask,dotnet,laravel,react,nodejs,flutter&theme=dark" />
-</div>
-
-### 🧠 AI / ML Stack
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv&theme=dark" />
-  <br/><br/>
-  <img src="https://img.shields.io/badge/HuggingFace-00ff41?style=for-the-badge&logo=huggingface&logoColor=0d0208"/>
-  <img src="https://img.shields.io/badge/Ollama-00ff41?style=for-the-badge&logo=ollama&logoColor=0d0208"/>
-  <img src="https://img.shields.io/badge/Groq-00ff41?style=for-the-badge&logo=groq&logoColor=0d0208"/>
-  <img src="https://img.shields.io/badge/LangChain-00ff41?style=for-the-badge&logo=langchain&logoColor=0d0208"/>
-</div>
-
-### 🗄️ Databases, Cloud & DevOps
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=mongodb,postgresql,supabase,firebase,docker,git,githubactions,vercel&theme=dark" />
-  <br/><br/>
-  <img src="https://skillicons.dev/icons?i=cloudinary,postman,figma,blender,kali,linux&theme=dark" />
+  <img width="100%" src="./tech-arsenal-3d.svg" alt="Tech Arsenal — 3D Hardware Matrix"/>
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0208,50:00ff41,100:0d0208&height=3" width="100%"/>
@@ -114,33 +86,8 @@
 
 ## 📊 GitHub Stats & Analytics
 
-```bash
-┌──(immad㉿matrix)-[~/stats]
-└─$ sudo cat github_analytics.log
-```
-
 <div align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=immad-khan&theme=github_dark" alt="Profile Details"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=immad-khan&show_icons=true&count_private=true&include_all_commits=true&rank_icon=github&bg_color=0a0f0a&border_color=00ff41&title_color=00ff41&text_color=c9ffd6&icon_color=00ff41" alt="GitHub Stats"/>
-  <img width="49%" src="https://streak-stats.demolab.com?user=immad-khan&background=0a0f0a&border=00ff41&stroke=00ff41&ring=00ff41&fire=ffb000&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=00ff41&sideLabels=00ff41&dates=7dffb0" alt="Streak Stats"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=immad-khan&layout=compact&langs_count=8&hide=html,css,tex&size_weight=0.5&count_weight=0.5&bg_color=0a0f0a&border_color=00ff41&title_color=00ff41&text_color=c9ffd6" alt="Top Languages"/>
-  <img width="49%" src="https://github-profile-trophy.vercel.app/?username=immad-khan&theme=matrix&no-frame=true&no-bg=true&margin-w=6&column=3" alt="Trophies"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=immad-khan&bg_color=0a0f0a&color=00ff41&line=00ff41&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Timeline" alt="Activity Graph"/>
+  <img width="100%" src="./github-analytics-3d.svg" alt="GitHub Stats, Streak, Languages, Trophies & 3D Activity Graph"/>
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0208,50:00ff41,100:0d0208&height=3" width="100%"/>
@@ -195,7 +142,7 @@
     <img src="https://img.shields.io/badge/Portfolio-0d0208?style=for-the-badge&logo=firefox&logoColor=00ff41" alt="Portfolio"/>
   </a>
   &nbsp;
-  <a href="https://linkedin.com/in/immad-khan](https://www.linkedin.com/in/immad-ahmed-2b5510353">
+  <a href="https://www.linkedin.com/in/immad-ahmed-2b5510353">
     <img src="https://img.shields.io/badge/LinkedIn-0d0208?style=for-the-badge&logo=linkedin&logoColor=00ff41" alt="LinkedIn"/>
   </a>
   &nbsp;
