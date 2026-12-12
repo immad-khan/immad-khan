@@ -113,16 +113,16 @@
 
 ### ⚙️ Today's Question: Software Engineering
 
-**What are the SOLID principles?**
+**What is the difference between processes and threads?**
 
 <details>
 <summary>💡 Click to reveal answer</summary>
 
-> S: Single Responsibility, O: Open/Closed, L: Liskov Substitution, I: Interface Segregation, D: Dependency Inversion
+> Process: Independent program in memory. Thread: Lightweight unit within a process that shares memory with other threads.
 
 </details>
 
-*Question #345 of 114*
+*Question #346 of 114*
 </div>
 <!-- END_DAILY_QA -->
 
