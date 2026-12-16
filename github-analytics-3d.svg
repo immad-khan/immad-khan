@@ -176,7 +176,7 @@
         <g transform="translate(0, 8)">
           <circle cx="12" cy="0" r="10" fill="#00ff41" fill-opacity="0.14" stroke="#00ff41" stroke-opacity="0.6"/>
           <path d="M8 0 L11 3 L17 -3" fill="none" stroke="#00ff41" stroke-width="1.8" stroke-linecap="round"/>
-          <text x="32" y="5" class="sans" font-size="15" font-weight="600" fill="#d9ffe4">2.35k Contributions on GitHub</text>
+          <text x="32" y="5" class="sans" font-size="15" font-weight="600" fill="#d9ffe4">2.36k Contributions on GitHub</text>
         </g>
         <g transform="translate(0, 44)">
           <circle cx="12" cy="0" r="10" fill="#00ff41" fill-opacity="0.14" stroke="#00ff41" stroke-opacity="0.6"/>
@@ -232,15 +232,15 @@
           <text x="1370" y="178.0" class="mono" font-size="10" fill="#7dffb0">500</text>
         
         <!-- Back 3D shadow ribbon -->
-        <path d="M 626.0 302.0 C 653.8 302.0, 659.9 300.1, 687.7 300.1 C 715.4 300.1, 721.6 291.1, 749.3 291.1 C 777.1 291.1, 783.2 268.5, 811.0 268.5 C 838.8 268.5, 844.9 267.2, 872.7 267.2 C 900.4 267.2, 906.6 269.9, 934.3 269.9 C 962.1 269.9, 968.2 266.1, 996.0 266.1 C 1023.8 266.1, 1029.9 265.6, 1057.7 265.6 C 1085.4 265.6, 1091.6 250.3, 1119.3 250.3 C 1147.1 250.3, 1153.2 233.5, 1181.0 233.5 C 1208.8 233.5, 1214.9 188.3, 1242.7 188.3 C 1270.4 188.3, 1276.6 168.2, 1304.3 168.2 C 1332.1 168.2, 1338.2 219.3, 1366.0 219.3 L 1366.0 302.0 L 626.0 302.0 Z"
+        <path d="M 626.0 302.0 C 653.8 302.0, 659.9 300.1, 687.7 300.1 C 715.4 300.1, 721.6 291.1, 749.3 291.1 C 777.1 291.1, 783.2 268.5, 811.0 268.5 C 838.8 268.5, 844.9 267.2, 872.7 267.2 C 900.4 267.2, 906.6 269.9, 934.3 269.9 C 962.1 269.9, 968.2 266.1, 996.0 266.1 C 1023.8 266.1, 1029.9 265.6, 1057.7 265.6 C 1085.4 265.6, 1091.6 250.3, 1119.3 250.3 C 1147.1 250.3, 1153.2 233.5, 1181.0 233.5 C 1208.8 233.5, 1214.9 188.3, 1242.7 188.3 C 1270.4 188.3, 1276.6 168.2, 1304.3 168.2 C 1332.1 168.2, 1338.2 219.0, 1366.0 219.0 L 1366.0 302.0 L 626.0 302.0 Z"
               fill="#006b22" opacity="0.38"/>
         <!-- 3D Top Bevel Crest connecting front & back curves -->
-        <path d="M 616.0 310.0 C 643.8 310.0, 649.9 308.1, 677.7 308.1 C 705.4 308.1, 711.6 299.1, 739.3 299.1 C 767.1 299.1, 773.2 276.5, 801.0 276.5 C 828.8 276.5, 834.9 275.2, 862.7 275.2 C 890.4 275.2, 896.6 277.9, 924.3 277.9 C 952.1 277.9, 958.2 274.1, 986.0 274.1 C 1013.8 274.1, 1019.9 273.6, 1047.7 273.6 C 1075.4 273.6, 1081.6 258.3, 1109.3 258.3 C 1137.1 258.3, 1143.2 241.5, 1171.0 241.5 C 1198.8 241.5, 1204.9 196.3, 1232.7 196.3 C 1260.4 196.3, 1266.6 176.2, 1294.3 176.2 C 1322.1 176.2, 1328.2 227.3, 1356.0 227.3 L 1366.0 219.3 L 1304.3 168.2 L 1242.7 188.3 L 1181.0 233.5 L 1119.3 250.3 L 1057.7 265.6 L 996.0 266.1 L 934.3 269.9 L 872.7 267.2 L 811.0 268.5 L 749.3 291.1 L 687.7 300.1 L 626.0 302.0 Z" fill="#6dff9d" opacity="0.45"/>
+        <path d="M 616.0 310.0 C 643.8 310.0, 649.9 308.1, 677.7 308.1 C 705.4 308.1, 711.6 299.1, 739.3 299.1 C 767.1 299.1, 773.2 276.5, 801.0 276.5 C 828.8 276.5, 834.9 275.2, 862.7 275.2 C 890.4 275.2, 896.6 277.9, 924.3 277.9 C 952.1 277.9, 958.2 274.1, 986.0 274.1 C 1013.8 274.1, 1019.9 273.6, 1047.7 273.6 C 1075.4 273.6, 1081.6 258.3, 1109.3 258.3 C 1137.1 258.3, 1143.2 241.5, 1171.0 241.5 C 1198.8 241.5, 1204.9 196.3, 1232.7 196.3 C 1260.4 196.3, 1266.6 176.2, 1294.3 176.2 C 1322.1 176.2, 1328.2 227.0, 1356.0 227.0 L 1366.0 219.0 L 1304.3 168.2 L 1242.7 188.3 L 1181.0 233.5 L 1119.3 250.3 L 1057.7 265.6 L 996.0 266.1 L 934.3 269.9 L 872.7 267.2 L 811.0 268.5 L 749.3 291.1 L 687.7 300.1 L 626.0 302.0 Z" fill="#6dff9d" opacity="0.45"/>
         <!-- Front Glowing Area -->
-        <path d="M 616.0 310.0 C 643.8 310.0, 649.9 308.1, 677.7 308.1 C 705.4 308.1, 711.6 299.1, 739.3 299.1 C 767.1 299.1, 773.2 276.5, 801.0 276.5 C 828.8 276.5, 834.9 275.2, 862.7 275.2 C 890.4 275.2, 896.6 277.9, 924.3 277.9 C 952.1 277.9, 958.2 274.1, 986.0 274.1 C 1013.8 274.1, 1019.9 273.6, 1047.7 273.6 C 1075.4 273.6, 1081.6 258.3, 1109.3 258.3 C 1137.1 258.3, 1143.2 241.5, 1171.0 241.5 C 1198.8 241.5, 1204.9 196.3, 1232.7 196.3 C 1260.4 196.3, 1266.6 176.2, 1294.3 176.2 C 1322.1 176.2, 1328.2 227.3, 1356.0 227.3 L 1356.0 310.0 L 616.0 310.0 Z" fill="url(#waveGrad)"/>
-        <path d="M 616.0 310.0 C 643.8 310.0, 649.9 308.1, 677.7 308.1 C 705.4 308.1, 711.6 299.1, 739.3 299.1 C 767.1 299.1, 773.2 276.5, 801.0 276.5 C 828.8 276.5, 834.9 275.2, 862.7 275.2 C 890.4 275.2, 896.6 277.9, 924.3 277.9 C 952.1 277.9, 958.2 274.1, 986.0 274.1 C 1013.8 274.1, 1019.9 273.6, 1047.7 273.6 C 1075.4 273.6, 1081.6 258.3, 1109.3 258.3 C 1137.1 258.3, 1143.2 241.5, 1171.0 241.5 C 1198.8 241.5, 1204.9 196.3, 1232.7 196.3 C 1260.4 196.3, 1266.6 176.2, 1294.3 176.2 C 1322.1 176.2, 1328.2 227.3, 1356.0 227.3" fill="none" stroke="#8cffb6" stroke-width="2.6" filter="url(#neonGlow)"/>
+        <path d="M 616.0 310.0 C 643.8 310.0, 649.9 308.1, 677.7 308.1 C 705.4 308.1, 711.6 299.1, 739.3 299.1 C 767.1 299.1, 773.2 276.5, 801.0 276.5 C 828.8 276.5, 834.9 275.2, 862.7 275.2 C 890.4 275.2, 896.6 277.9, 924.3 277.9 C 952.1 277.9, 958.2 274.1, 986.0 274.1 C 1013.8 274.1, 1019.9 273.6, 1047.7 273.6 C 1075.4 273.6, 1081.6 258.3, 1109.3 258.3 C 1137.1 258.3, 1143.2 241.5, 1171.0 241.5 C 1198.8 241.5, 1204.9 196.3, 1232.7 196.3 C 1260.4 196.3, 1266.6 176.2, 1294.3 176.2 C 1322.1 176.2, 1328.2 227.0, 1356.0 227.0 L 1356.0 310.0 L 616.0 310.0 Z" fill="url(#waveGrad)"/>
+        <path d="M 616.0 310.0 C 643.8 310.0, 649.9 308.1, 677.7 308.1 C 705.4 308.1, 711.6 299.1, 739.3 299.1 C 767.1 299.1, 773.2 276.5, 801.0 276.5 C 828.8 276.5, 834.9 275.2, 862.7 275.2 C 890.4 275.2, 896.6 277.9, 924.3 277.9 C 952.1 277.9, 958.2 274.1, 986.0 274.1 C 1013.8 274.1, 1019.9 273.6, 1047.7 273.6 C 1075.4 273.6, 1081.6 258.3, 1109.3 258.3 C 1137.1 258.3, 1143.2 241.5, 1171.0 241.5 C 1198.8 241.5, 1204.9 196.3, 1232.7 196.3 C 1260.4 196.3, 1266.6 176.2, 1294.3 176.2 C 1322.1 176.2, 1328.2 227.0, 1356.0 227.0" fill="none" stroke="#8cffb6" stroke-width="2.6" filter="url(#neonGlow)"/>
         <!-- Right-side 3D cliff closure -->
-        <path d="M 1356.0 227.3 L 1366.0 219.3 L 1366.0 302.0 L 1356.0 310.0 Z"
+        <path d="M 1356.0 227.0 L 1366.0 219.0 L 1366.0 302.0 L 1356.0 310.0 Z"
               fill="#009e33" opacity="0.55" stroke="#8cffb6" stroke-width="0.8"/>
         
               <line x1="616.0" y1="310" x2="616.0" y2="316" stroke="#00ff41" stroke-opacity="0.45"/>
@@ -319,7 +319,7 @@
             <text x="12" y="1" text-anchor="middle" class="mono" font-size="12" fill="#00ff41">◈</text>
             <text x="36" y="1" class="sans" font-size="14.5" font-weight="600" fill="#c9ffd6">Total Commits (All-Time)</text>
             <line x1="245" y1="-3" x2="365" y2="-3" stroke="#00ff41" stroke-opacity="0.16" stroke-dasharray="2 5"/>
-            <text x="415" y="1" text-anchor="end" class="mono" font-size="15.5" font-weight="800" fill="#ffffff">2,256</text>
+            <text x="415" y="1" text-anchor="end" class="mono" font-size="15.5" font-weight="800" fill="#ffffff">2,257</text>
           </g>
         
           <g transform="translate(84, 514)">
@@ -343,7 +343,7 @@
             <text x="12" y="1" text-anchor="middle" class="mono" font-size="12" fill="#00ff41">▲</text>
             <text x="36" y="1" class="sans" font-size="14.5" font-weight="600" fill="#c9ffd6">Total Contributions</text>
             <line x1="245" y1="-3" x2="365" y2="-3" stroke="#00ff41" stroke-opacity="0.16" stroke-dasharray="2 5"/>
-            <text x="415" y="1" text-anchor="end" class="mono" font-size="15.5" font-weight="800" fill="#ffffff">2,355</text>
+            <text x="415" y="1" text-anchor="end" class="mono" font-size="15.5" font-weight="800" fill="#ffffff">2,356</text>
           </g>
         
   
@@ -409,7 +409,7 @@
       <!-- Col 1: Total Contributions -->
       <g transform="translate(877, 508)">
         <ellipse cx="0" cy="64" rx="68" ry="10" fill="#00ff41" opacity="0.08" filter="url(#blurSm)"/>
-        <text x="0" y="-4" text-anchor="middle" class="sans" font-size="34" font-weight="900" fill="#ffffff" filter="url(#neonGlow)">2,355</text>
+        <text x="0" y="-4" text-anchor="middle" class="sans" font-size="34" font-weight="900" fill="#ffffff" filter="url(#neonGlow)">2,356</text>
         <text x="0" y="26" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#00ff41">Total Contributions</text>
         <text x="0" y="48" text-anchor="middle" class="mono" font-size="10.5" fill="#9effc0">May 25, 2025 - Present</text>
       </g>
@@ -425,17 +425,17 @@
         <circle cx="0" cy="-52" r="13" fill="#031309" stroke="#00ff41" stroke-width="1.2"/>
         <path d="M0 -61 C4 -56 7 -52 5 -47 C4 -44 1 -43 0 -43 C-2 -43 -5 -45 -5 -49 C-5 -53 -2 -56 0 -61 Z"
               fill="#ffb000" stroke="#ffe066" stroke-width="0.8"/>
-        <text x="0" y="9" text-anchor="middle" class="sans" font-size="30" font-weight="900" fill="#ffffff">136</text>
+        <text x="0" y="9" text-anchor="middle" class="sans" font-size="30" font-weight="900" fill="#ffffff">137</text>
         <text x="0" y="72" text-anchor="middle" class="sans" font-size="13.5" font-weight="800" fill="#00ff41">Current Streak</text>
-        <text x="0" y="90" text-anchor="middle" class="mono" font-size="10.5" fill="#9effc0">Aug 2 - Dec 15</text>
+        <text x="0" y="90" text-anchor="middle" class="mono" font-size="10.5" fill="#9effc0">Aug 2 - Dec 16</text>
       </g>
 
       <!-- Col 3: Longest Streak -->
       <g transform="translate(1333, 508)">
         <ellipse cx="0" cy="64" rx="68" ry="10" fill="#00ff41" opacity="0.08" filter="url(#blurSm)"/>
-        <text x="0" y="-4" text-anchor="middle" class="sans" font-size="34" font-weight="900" fill="#ffffff" filter="url(#neonGlow)">136</text>
+        <text x="0" y="-4" text-anchor="middle" class="sans" font-size="34" font-weight="900" fill="#ffffff" filter="url(#neonGlow)">137</text>
         <text x="0" y="26" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#00ff41">Longest Streak</text>
-        <text x="0" y="48" text-anchor="middle" class="mono" font-size="10.5" fill="#9effc0">Aug 2 - Dec 15</text>
+        <text x="0" y="48" text-anchor="middle" class="mono" font-size="10.5" fill="#9effc0">Aug 2 - Dec 16</text>
       </g>
     
 
@@ -764,7 +764,7 @@
             <!-- Rank & Telemetry -->
             <text x="-18" y="-17" class="mono" font-size="10" font-weight="700" fill="#8cffb6" letter-spacing="0.8">COMMITS</text>
             <text x="-18" y="8" class="sans" font-size="22" font-weight="900" fill="#00ff41">SS</text>
-            <text x="-18" y="27" class="mono" font-size="10.5" fill="#d9ffe4">2,256 Commits</text>
+            <text x="-18" y="27" class="mono" font-size="10.5" fill="#d9ffe4">2,257 Commits</text>
           </g>
         
           <g transform="translate(1105, 772)">
@@ -793,7 +793,7 @@
             <!-- Rank & Telemetry -->
             <text x="-18" y="-17" class="mono" font-size="10" font-weight="700" fill="#8cffb6" letter-spacing="0.8">STREAK</text>
             <text x="-18" y="8" class="sans" font-size="22" font-weight="900" fill="#ffb000">S+</text>
-            <text x="-18" y="27" class="mono" font-size="10.5" fill="#d9ffe4">136d Unbroken</text>
+            <text x="-18" y="27" class="mono" font-size="10.5" fill="#d9ffe4">137d Unbroken</text>
           </g>
         
           <g transform="translate(1324, 772)">
@@ -1597,7 +1597,7 @@
               <text x="1346.1" y="1115.1" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#d9ffe4">33</text>
             
               <circle cx="1388.0" cy="1228.0" r="4" fill="#ffffff" stroke="#00ff41" stroke-width="2" filter="url(#neonGlow)"/>
-              <text x="1388.0" y="1218.0" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#d9ffe4">0</text>
+              <text x="1388.0" y="1218.0" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#d9ffe4">1</text>
             
   
       <path id="activityLaserPath" d="M 132.0 1176.9 C 150.8 1176.9, 155.0 1147.8, 173.9 1147.8 C 192.7 1147.8, 196.9 1125.1, 215.7 1125.1 C 234.6 1125.1, 238.8 1154.2, 257.6 1154.2 C 276.4 1154.2, 280.6 1225.5, 299.5 1225.5 C 318.3 1225.5, 322.5 1209.3, 341.3 1209.3 C 360.2 1209.3, 364.4 1228.0, 383.2 1228.0 C 402.0 1228.0, 406.2 1102.4, 425.1 1102.4 C 443.9 1102.4, 448.1 1167.2, 466.9 1167.2 C 485.8 1167.2, 490.0 1228.0, 508.8 1228.0 C 527.6 1228.0, 531.8 1228.0, 550.7 1228.0 C 569.5 1228.0, 573.7 1228.0, 592.5 1228.0 C 611.4 1228.0, 615.6 1167.2, 634.4 1167.2 C 653.2 1167.2, 657.4 1183.4, 676.3 1183.4 C 695.1 1183.4, 699.3 1134.8, 718.1 1134.8 C 737.0 1134.8, 741.2 1089.4, 760.0 1089.4 C 778.8 1089.4, 783.0 1099.2, 801.9 1099.2 C 820.7 1099.2, 824.9 1147.8, 843.7 1147.8 C 862.6 1147.8, 866.8 1228.0, 885.6 1228.0 C 904.4 1228.0, 908.6 1225.5, 927.5 1225.5 C 946.3 1225.5, 950.5 1222.3, 969.3 1222.3 C 988.2 1222.3, 992.4 1228.0, 1011.2 1228.0 C 1030.0 1228.0, 1034.2 1115.4, 1053.1 1115.4 C 1071.9 1115.4, 1076.1 1212.6, 1094.9 1212.6 C 1113.8 1212.6, 1118.0 1225.5, 1136.8 1225.5 C 1155.6 1225.5, 1159.8 1219.0, 1178.7 1219.0 C 1197.5 1219.0, 1201.7 1138.0, 1220.5 1138.0 C 1239.4 1138.0, 1243.6 1095.9, 1262.4 1095.9 C 1281.2 1095.9, 1285.4 1121.8, 1304.3 1121.8 C 1323.1 1121.8, 1327.3 1125.1, 1346.1 1125.1 C 1365.0 1125.1, 1369.2 1228.0, 1388.0 1228.0" fill="none"/>
