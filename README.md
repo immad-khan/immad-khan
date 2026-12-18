@@ -113,16 +113,16 @@
 
 ### ⚙️ Today's Question: Software Engineering
 
-**What is a design pattern? Name common ones.**
+**What are your thoughts on declarative vs. imperative paradigms such as functional and object-oriented programming?**
 
 <details>
 <summary>💡 Click to reveal answer</summary>
 
-> Reusable solutions to common problems. Examples: Singleton, Factory, Observer, Strategy, Decorator, MVC.
+> Imperative code describes how to do something step by step (loops, mutable state, OOP methods changing object state). Declarative code describes what result you want (SQL, React JSX, functional pipelines like map/filter/reduce). Declarative/functional code is easier to reason about, test, and parallelize because it avoids side effects. OOP is strong for modeling domain entities and encapsulating state. In practice I mix them: OOP for structure and boundaries, functional style for data transformation, and I pick whichever keeps the code simplest for the problem.
 
 </details>
 
-*Question #351 of 114*
+*Question #352 of 114*
 </div>
 <!-- END_DAILY_QA -->
 
