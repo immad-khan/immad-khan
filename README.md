@@ -113,16 +113,16 @@
 
 ### ⚙️ Today's Question: Software Engineering
 
-**What are your most used design patterns and in what contexts do you use them?**
+**What is "Agile" software development and what are your thoughts on it?**
 
 <details>
 <summary>💡 Click to reveal answer</summary>
 
-> Factory (creating objects without hard-coding concrete classes, e.g. payment or notification providers), Singleton (shared resources like config or a DB connection pool, used sparingly), Observer (event systems, UI state updates, pub/sub), Strategy (swappable algorithms like pricing or sorting rules), Repository (separating data access from business logic), and Dependency Injection (testability and loose coupling). I use patterns to solve a real problem, not to add abstraction upfront.
+> Agile is an iterative approach where teams deliver small working increments in short sprints, gather feedback continuously, and adapt to changing requirements. I like it because it reduces risk, surfaces problems early, and keeps the team aligned with users. Its weaknesses show when teams skip planning, treat ceremonies as bureaucracy, or let scope creep. It works best with clear priorities, a good backlog, and honest retrospectives.
 
 </details>
 
-*Question #353 of 114*
+*Question #354 of 114*
 </div>
 <!-- END_DAILY_QA -->
 
