@@ -113,16 +113,16 @@
 
 ### ⚙️ Today's Question: Software Engineering
 
-**What is "Agile" software development and what are your thoughts on it?**
+**What are your thoughts on software testing?**
 
 <details>
 <summary>💡 Click to reveal answer</summary>
 
-> Agile is an iterative approach where teams deliver small working increments in short sprints, gather feedback continuously, and adapt to changing requirements. I like it because it reduces risk, surfaces problems early, and keeps the team aligned with users. Its weaknesses show when teams skip planning, treat ceremonies as bureaucracy, or let scope creep. It works best with clear priorities, a good backlog, and honest retrospectives.
+> Testing is essential for confidence when changing code. I follow the test pyramid: many fast unit tests, fewer integration tests, and a small number of end-to-end tests. Tests should be reliable, readable, and focused on behavior rather than implementation. Good tests enable safe refactoring and CI/CD, but 100% coverage is not the goal; meaningful coverage of critical paths and edge cases is.
 
 </details>
 
-*Question #354 of 114*
+*Question #355 of 114*
 </div>
 <!-- END_DAILY_QA -->
 
