@@ -113,16 +113,16 @@
 
 ### ⚙️ Today's Question: Software Engineering
 
-**What are your thoughts on software testing?**
+**Describe a difficult bug you were tasked with fixing in a large application. How did you debug the issue?**
 
 <details>
 <summary>💡 Click to reveal answer</summary>
 
-> Testing is essential for confidence when changing code. I follow the test pyramid: many fast unit tests, fewer integration tests, and a small number of end-to-end tests. Tests should be reliable, readable, and focused on behavior rather than implementation. Good tests enable safe refactoring and CI/CD, but 100% coverage is not the goal; meaningful coverage of critical paths and edge cases is.
+> Use the STAR format. Example: an intermittent production error appeared only under load. I reproduced it by checking logs and recent deployments, narrowed it down with breakpoints and added logging, and found a race condition on shared state. I fixed it with proper synchronization/idempotent handling, added a regression test, and documented the root cause. Key points: systematic reproduction, isolating variables, finding root cause rather than patching symptoms, and preventing recurrence.
 
 </details>
 
-*Question #355 of 114*
+*Question #356 of 114*
 </div>
 <!-- END_DAILY_QA -->
 
