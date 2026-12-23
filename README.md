@@ -113,16 +113,16 @@
 
 ### ⚙️ Today's Question: Software Engineering
 
-**Describe a difficult bug you were tasked with fixing in a large application. How did you debug the issue?**
+**How do you explain technical challenges to stakeholders who do not have technical knowledge or backgrounds?**
 
 <details>
 <summary>💡 Click to reveal answer</summary>
 
-> Use the STAR format. Example: an intermittent production error appeared only under load. I reproduced it by checking logs and recent deployments, narrowed it down with breakpoints and added logging, and found a race condition on shared state. I fixed it with proper synchronization/idempotent handling, added a regression test, and documented the root cause. Key points: systematic reproduction, isolating variables, finding root cause rather than patching symptoms, and preventing recurrence.
+> Avoid jargon, use analogies, and focus on impact: cost, time, risk, and user experience. Lead with the conclusion, then offer options with trade-offs and a recommendation. Use visuals or simple diagrams where helpful, and check understanding by asking for their questions.
 
 </details>
 
-*Question #356 of 114*
+*Question #357 of 114*
 </div>
 <!-- END_DAILY_QA -->
 
