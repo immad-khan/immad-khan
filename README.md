@@ -113,16 +113,16 @@
 
 ### ⚙️ Today's Question: Software Engineering
 
-**What aspect of our company, product or team interests you most?**
+**How do you determine a project's success?**
 
 <details>
 <summary>💡 Click to reveal answer</summary>
 
-> Research the company beforehand and tailor the answer. Structure: (1) a specific product, technology, or mission point you genuinely find interesting, (2) how it connects to your skills and experience, (3) what you hope to learn or contribute. Avoid generic answers like 'good culture' without specifics.
+> Success is measured against goals defined upfront: delivered on time and within budget, meets requirements and quality standards, achieves business or user outcomes (adoption, satisfaction, performance metrics, revenue or cost savings), and is maintainable. Post-launch metrics, stakeholder feedback, and team retrospectives confirm whether it truly succeeded.
 
 </details>
 
-*Question #358 of 114*
+*Question #359 of 114*
 </div>
 <!-- END_DAILY_QA -->
 
