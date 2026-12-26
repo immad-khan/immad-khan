@@ -113,16 +113,16 @@
 
 ### ⚙️ Today's Question: Software Engineering
 
-**How do you determine a project's success?**
+**What are the differences between statically and dynamically typed languages?**
 
 <details>
 <summary>💡 Click to reveal answer</summary>
 
-> Success is measured against goals defined upfront: delivered on time and within budget, meets requirements and quality standards, achieves business or user outcomes (adoption, satisfaction, performance metrics, revenue or cost savings), and is maintainable. Post-launch metrics, stakeholder feedback, and team retrospectives confirm whether it truly succeeded.
+> Statically typed languages (Java, C++, TypeScript) check types at compile time, catching errors early and enabling better tooling and performance. Dynamically typed languages (Python, JavaScript) check types at runtime, offering flexibility and faster prototyping but with more runtime errors.
 
 </details>
 
-*Question #359 of 114*
+*Question #360 of 114*
 </div>
 <!-- END_DAILY_QA -->
 
