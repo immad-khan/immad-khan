@@ -113,16 +113,16 @@
 
 ### ⚙️ Today's Question: Software Engineering
 
-**What are the differences between statically and dynamically typed languages?**
+**What is the difference between a list and a tuple in Python, and when would you use each?**
 
 <details>
 <summary>💡 Click to reveal answer</summary>
 
-> Statically typed languages (Java, C++, TypeScript) check types at compile time, catching errors early and enabling better tooling and performance. Dynamically typed languages (Python, JavaScript) check types at runtime, offering flexibility and faster prototyping but with more runtime errors.
+> Lists are mutable, ordered collections ([1, 2, 3]) used when data changes. Tuples are immutable, ordered collections ((1, 2, 3)) used for fixed data such as coordinates or dictionary keys. Tuples are slightly faster and memory-efficient, and are hashable if their contents are hashable.
 
 </details>
 
-*Question #360 of 114*
+*Question #361 of 114*
 </div>
 <!-- END_DAILY_QA -->
 
