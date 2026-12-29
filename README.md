@@ -113,16 +113,26 @@
 
 ### ⚙️ Today's Question: Software Engineering
 
-**Explain Python's GIL (Global Interpreter Lock) and its implications.**
+**What are Python decorators, and can you write a simple example?**
 
 <details>
 <summary>💡 Click to reveal answer</summary>
 
-> The GIL is a mutex in CPython that allows only one thread to execute Python bytecode at a time, protecting memory management (reference counting). Implication: multithreading does not speed up CPU-bound tasks, but it works well for I/O-bound tasks. For CPU-bound work use multiprocessing, native extensions (NumPy), or alternative implementations.
+> A decorator is a function that wraps another function to add behavior without modifying its code.
+
+def log(func):
+    def wrapper(*args, **kwargs):
+        print(f'Calling {func.__name__}')
+        return func(*args, **kwargs)
+    return wrapper
+
+@log
+def greet(name):
+    return f'Hello {name}'
 
 </details>
 
-*Question #362 of 114*
+*Question #363 of 114*
 </div>
 <!-- END_DAILY_QA -->
 
