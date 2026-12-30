@@ -113,26 +113,16 @@
 
 ### ⚙️ Today's Question: Software Engineering
 
-**What are Python decorators, and can you write a simple example?**
+**What is a generator in Python, and how does it differ from a list?**
 
 <details>
 <summary>💡 Click to reveal answer</summary>
 
-> A decorator is a function that wraps another function to add behavior without modifying its code.
-
-def log(func):
-    def wrapper(*args, **kwargs):
-        print(f'Calling {func.__name__}')
-        return func(*args, **kwargs)
-    return wrapper
-
-@log
-def greet(name):
-    return f'Hello {name}'
+> A generator produces values lazily one at a time using yield, so it does not store all values in memory. A list stores all elements at once. Generators are memory-efficient for large or infinite sequences but can be iterated only once and do not support indexing.
 
 </details>
 
-*Question #363 of 114*
+*Question #364 of 114*
 </div>
 <!-- END_DAILY_QA -->
 
