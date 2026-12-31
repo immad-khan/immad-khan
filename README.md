@@ -113,16 +113,16 @@
 
 ### ⚙️ Today's Question: Software Engineering
 
-**What is a generator in Python, and how does it differ from a list?**
+**What are *args and **kwargs, and when would you use them?**
 
 <details>
 <summary>💡 Click to reveal answer</summary>
 
-> A generator produces values lazily one at a time using yield, so it does not store all values in memory. A list stores all elements at once. Generators are memory-efficient for large or infinite sequences but can be iterated only once and do not support indexing.
+> *args collects extra positional arguments into a tuple; **kwargs collects extra keyword arguments into a dict. Use them for flexible function signatures, decorators, wrappers, and passing arguments through to other functions.
 
 </details>
 
-*Question #364 of 114*
+*Question #365 of 114*
 </div>
 <!-- END_DAILY_QA -->
 
