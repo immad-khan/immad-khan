@@ -113,16 +113,16 @@
 
 ### ⚙️ Today's Question: Software Engineering
 
-**What are *args and **kwargs, and when would you use them?**
+**Explain Big O Notation in simple terms**
 
 <details>
 <summary>💡 Click to reveal answer</summary>
 
-> *args collects extra positional arguments into a tuple; **kwargs collects extra keyword arguments into a dict. Use them for flexible function signatures, decorators, wrappers, and passing arguments through to other functions.
+> Big O describes how an algorithm's performance scales as input size grows. O(1) = instant, O(n) = linear, O(n²) = slow for large data.
 
 </details>
 
-*Question #365 of 114*
+*Question #1 of 114*
 </div>
 <!-- END_DAILY_QA -->
 
